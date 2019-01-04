@@ -15,38 +15,38 @@ Mario object has such nonstandart propeties:
     | InWater        | "True" or "False"|  
 
 
-* Background
+* **Background**
 ## Enemies objects  
-* Goomba
-* Koopa  
+* **Goomba**
+* **Koopa**  
  
     | Property Name  | Values |
     | -------------- | ------ |
     | Flying         | "0" - normal, "1" - jumping, "2" - levitating|
 
-* BuzzyBeetle
-* HammerBro
-* LakitySpawner
-* CheepCheep
-* CheepCheepSpawner
-* Blooper
-* BulletBillSpawner
-* PiranhaPlant
-* Podoboo
-* FireBar
+* **BuzzyBeetle**
+* **HammerBro**
+* **LakitySpawner**
+* **CheepCheep**
+* **CheepCheepSpawner**
+* **Blooper**
+* **BulletBillSpawner**
+* **PiranhaPlant**
+* **Podoboo**
+* **FireBar**
 
     | Property Name  | Values |
     | -------------- | ------ |
     | Speed         | "-2.0" ... "2.0" |
     | Height         | used as fire length |
 
-* Bowser
+* **Bowser**
 
 ## Pickups objects 
-* Coin 
+* **Coin** 
 ## Items objecs
-* Jumper
-* MoveablePlatform
+* **Jumper**
+* **MoveablePlatform**
 
     | Property Name  | Values |
     | -------------- | ------ |
@@ -55,7 +55,7 @@ Mario object has such nonstandart propeties:
     | Period         | "0" .. "10" (used for 1,2 modes only) |
     | Phase          | "0" or "1"  (used for 1,2 modes only) |
 
-* FallingPlatform
-* PlatformSystem
+* **FallingPlatform**
+* **PlatformSystem**
   
 ## Level portals  
