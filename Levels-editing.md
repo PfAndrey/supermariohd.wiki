@@ -21,7 +21,6 @@ Each level file has two layers:
  
     | Property Name  | Values |
     | -------------- | ------ |
-    | Name           | Koopa  |
     | Flying         | "0" - normal, "1" - jumping, "2" - levitating|
 
 * BuzzyBeetle
@@ -37,7 +36,6 @@ Each level file has two layers:
 
     | Property Name  | Values |
     | -------------- | ------ |
-    | Name           | FireBar|
     | Speed         | "-2.0" ... "2.0" |
     | Height         | used as fire length |
 
@@ -51,7 +49,6 @@ Each level file has two layers:
 
     | Property Name  | Values |
     | -------------- | ------ |
-    | Name           | MoveablePlatform  |
     | Orientation    | "0" - vertical, "1" - horizontal, "2" - elevator, "3" - skate|
     | Amplitude      | "0" .. "300" (used for 1,2 modes only) |
     | Period         | "0" .. "10" (used for 1,2 modes only) |
