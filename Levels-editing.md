@@ -7,8 +7,8 @@ Each level file has two layers:
 ## Tile map layer  
 ## Common objects
 * **Mario**  
-Mario object position determinate spawned position of the player at the current level.  
-Mario object has such nonstandart propeties:  
+Position of the Mario object determinate spawned position of the player at the current level.  
+The Mario object has such nonstandart propeties:  
 
     | Property Name  | Values |
     | -------------- | ------ |
