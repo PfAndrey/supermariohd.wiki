@@ -22,6 +22,12 @@ Each level file has two layers:
 * FireBar
 * Bowser
 
-## Pickups objects  
-## Items objecs  
+## Pickups objects 
+* Coin 
+## Items objecs
+* Jumper
+* MoveablePlatform
+* FallingPlatform
+* PlatformSystem
+  
 ## Level portals  
