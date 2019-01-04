@@ -5,9 +5,10 @@ Each level file has two layers:
 * Tile map layer: Blocks (Brick, Empty Question etc) and background decorations (clouds, trees, hills etc).     
 * Object layer: Enemies, Pickups, Items (Jumpers, Elavators, Level portals).  
 ## Tile map layer  
-## Mario object
-* Mario object position determinate spawned position of the player at the level.  
-* Mario object has such nonstandart propeties:  
+## Common objects
+* Mario
+Mario object position determinate spawned position of the player at the level.  
+Mario object has such nonstandart propeties:  
 
     | Property Name  | Values |
     | -------------- | ------ |
