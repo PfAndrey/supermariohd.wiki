@@ -9,10 +9,6 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 * Goomba
-
-| Property Name  | Values |
-| -------------- | ----------------- |
-| Name           | Goomba |
 * Koopa  
  
 | Property Name  | Values |
@@ -30,6 +26,12 @@ Each level file has two layers:
 * PiranhaPlant
 * Podoboo
 * FireBar
+
+| Property Name  | Values |
+| -------------- | ------ |
+| Name           | FireBar|
+| Speed         | "-2.0" ... "2.0" |
+
 * Bowser
 
 ## Pickups objects 
