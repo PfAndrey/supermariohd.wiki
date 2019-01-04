@@ -9,10 +9,10 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 * Goomba
-* Koopa
+* Koopa  
 |   |   |   |   |   |
 |---|---|---|---|---|
-|   |   |   |   |   |
+|   |   |   |   |   |  
 * BuzzyBeetle
 * HammerBro
 * LakitySpawner
