@@ -15,7 +15,7 @@ Mario object has such nonstandart propeties:
     | InWater        | "True" or "False"|  
 
 
-## Background object
+* Background
 ## Enemies objects  
 * Goomba
 * Koopa  
