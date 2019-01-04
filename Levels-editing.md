@@ -13,6 +13,12 @@ Mario object position determinate spawned position at the level.
     | Name           | Mario  |
     | InWater        | "True" or "False"|  
 
+ 
+    | Property Name  | Values |
+    | -------------- | ------ |
+    | Name           | Koopa  |
+    | Flying         | "0" - normal, "1" - jumping, "2" - levitating|
+
 ## Background object
 ## Enemies objects  
 * Goomba
