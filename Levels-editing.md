@@ -31,6 +31,7 @@ Each level file has two layers:
     | -------------- | ------ |
     | Name           | FireBar|
     | Speed         | "-2.0" ... "2.0" |
+    | Height         | used as fire length |
 
 * Bowser
 
