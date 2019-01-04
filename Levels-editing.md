@@ -8,6 +8,7 @@ Each level file has two layers:
 ## Mario object
 ## Background object
 ## Enemies objects  
+### Goomba
 ## Pickups objects  
 ## Items objecs  
 ## Level portals  
