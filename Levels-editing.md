@@ -14,7 +14,7 @@ Each level file has two layers:
 | Property Name  | Values |
 | -------------- | ------ |
 | Name           | Koopa  |
-| Flying         | "0" - normal state, "1" - jumping, "3" - levetating       |
+| Flying         | "0" - normal, "1" - jumping, "3" - levitating|
 
 * BuzzyBeetle
 * HammerBro
