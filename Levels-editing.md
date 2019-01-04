@@ -14,6 +14,13 @@ Each level file has two layers:
 * HammerBro
 * LakitySpawner
 * CheepCheep
+* CheepCheepSpawner
+* Blooper
+* BulletBillSpawner
+* PiranhaPlant
+* Podoboo
+* FireBar
+* Bowser
 
 ## Pickups objects  
 ## Items objecs  
