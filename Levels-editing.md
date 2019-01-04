@@ -6,7 +6,7 @@ Each level file has two layers:
 * Object layer: Enemies, Pickups, Items (Jumpers, Elavators, Level portals).  
 ## Tile map layer  
 ## Mario object
-### Mario object position determinate spawned position at the level.  
+* Mario object position determinate spawned position at the level.  
 
     | Property Name  | Values |
     | -------------- | ------ |
