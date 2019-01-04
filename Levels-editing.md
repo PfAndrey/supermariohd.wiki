@@ -9,12 +9,15 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 * Goomba
+| Property Name  | Values |
+| -------------- | ------ |
+| Name           | Goomba |
 * Koopa  
  
 | Property Name  | Values |
 | -------------- | ------ |
 | Name           | Koopa  |
-| Flying         | "0" - normal, "1" - jumping, "3" - levitating|
+| Flying         | "0" - normal, "1" - jumping, "2" - levitating|
 
 * BuzzyBeetle
 * HammerBro
