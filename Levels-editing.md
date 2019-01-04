@@ -6,11 +6,11 @@ Each level file has two layers:
 * Object layer: Enemies, Pickups, Items (Jumpers, Elavators, Level portals).  
 ## Tile map layer  
 ## Mario object
-* Mario object position determinate spawned position of the player at the level.  
+* Mario object position determinate spawned position of the player at the level.
+* Mario object has such nonstandart propeties:
 
     | Property Name  | Values |
     | -------------- | ------ |
-    | Name           | Mario  |
     | InWater        | "True" or "False"|  
 
 
