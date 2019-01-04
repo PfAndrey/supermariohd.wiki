@@ -8,7 +8,7 @@ Each level file has two layers:
 ## Common objects
 * **Mario**  
 Position of the Mario object determinate spawned position of the player at the current level.  
-The Mario object has such nonstandart propeties:  
+The Mario object has such non-standart properties:  
 
     | Property Name  | Values |
     | -------------- | ------ |
