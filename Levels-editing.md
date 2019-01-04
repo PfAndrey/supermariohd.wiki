@@ -38,7 +38,6 @@ The Mario object has such nonstandart propeties:
     | Property Name  | Values |
     | -------------- | ------ |
     | Speed         | "-2.0" ... "2.0" |
-    | Height         | used as fire length |
 
 * **Bowser**
 
