@@ -9,6 +9,7 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 * Goomba
+
 | Property Name  | Values |
 | -------------- | ------ |
 | Name           | Goomba |
