@@ -10,12 +10,9 @@ Each level file has two layers:
 ## Enemies objects  
 * Goomba
 * Koopa   
-
 | First Header  | Second Header |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 * BuzzyBeetle
 * HammerBro
 * LakitySpawner
