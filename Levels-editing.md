@@ -27,10 +27,10 @@ Each level file has two layers:
 * Podoboo
 * FireBar
 
-| Property Name  | Values |
-| -------------- | ------ |
-| Name           | FireBar|
-| Speed         | "-2.0" ... "2.0" |
+    | Property Name  | Values |
+    | -------------- | ------ |
+    | Name           | FireBar|
+    | Speed         | "-2.0" ... "2.0" |
 
 * Bowser
 
