@@ -9,7 +9,7 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 * Goomba
-* Koopa  
+* Koopa   
 | Tables   |      Are      |  Cool |
 |----------|:-------------:|------:|
 | col 1 is |  left-aligned | $1600 |
