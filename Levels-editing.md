@@ -9,7 +9,6 @@ Each level file has two layers:
 Mario object position determinate spawned position of the player at the level.  
 Mario object has such nonstandart propeties:  
 
-###  
     | Property Name  | Values |
     | -------------- | ------ |
     | InWater        | "True" or "False"|  
