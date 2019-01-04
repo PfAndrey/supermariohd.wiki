@@ -10,9 +10,6 @@ Each level file has two layers:
 ## Enemies objects  
 * Goomba
 * Koopa   
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
 * BuzzyBeetle
 * HammerBro
 * LakitySpawner
