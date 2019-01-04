@@ -11,10 +11,10 @@ Each level file has two layers:
 * Goomba
 * Koopa  
  
-| Property Name  | Type | Values |
-| -------------- | ---- | ------ |
-| Name           |String|        |
-| Flying         |  Int |        |
+| Property Name  | Values |
+| -------------- | ------ |
+| Name           | Koopa  |
+| Flying         | "0" - normal state, "1" - jumping, "3" - levetating       |
 
 * BuzzyBeetle
 * HammerBro
