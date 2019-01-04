@@ -9,6 +9,8 @@ Each level file has two layers:
 ## Background object
 ## Enemies objects  
 ### Goomba
+### Koopa
+### BuzzyBeetle
 ## Pickups objects  
 ## Items objecs  
 ## Level portals  
