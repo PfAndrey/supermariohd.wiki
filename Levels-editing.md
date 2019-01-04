@@ -10,7 +10,7 @@ Each level file has two layers:
     | Property Name  | Values |
     | -------------- | ------ |
     | Name           | Mario  |
-    | InWater        | "True" or "False"|
+    | InWater        | "True" or "False"|  
 
 ## Background object
 ## Enemies objects  
