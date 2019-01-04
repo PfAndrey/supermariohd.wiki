@@ -40,6 +40,15 @@ Each level file has two layers:
 ## Items objecs
 * Jumper
 * MoveablePlatform
+
+    | Property Name  | Values |
+    | -------------- | ------ |
+    | Name           | MoveablePlatform  |
+    | Amplitude      | "0" .. "300" |
+    | Orientation    | "0" - vertical, "1" - horizontal, "2" - elevator, "3" - skate|
+    | Period         | "0" .. "10" |
+    | Phase          | "0" or "1"  |
+
 * FallingPlatform
 * PlatformSystem
   
