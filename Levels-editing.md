@@ -8,9 +8,9 @@ Each level file has two layers:
 ## Mario object
 ## Background object
 ## Enemies objects  
-### Goomba
-### Koopa
-### BuzzyBeetle
+* Goomba
+* Koopa
+* Buzzy Beetle
 ## Pickups objects  
 ## Items objecs  
 ## Level portals  
