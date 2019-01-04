@@ -11,7 +11,7 @@ Each level file has two layers:
 * Goomba
 
 | Property Name  | Values |
-| -------------- | ------ |
+| -------------- | ----------------- |
 | Name           | Goomba |
 * Koopa  
  
