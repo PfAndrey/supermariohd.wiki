@@ -6,6 +6,12 @@ Each level file has two layers:
 * Object layer: Enemies, Pickups, Items (Jumpers, Elavators, Level portals).  
 ## Tile map layer  
 ## Mario object
+
+    | Property Name  | Values |
+    | -------------- | ------ |
+    | Name           | Mario  |
+    | InWater        | "True" or "False"|
+
 ## Background object
 ## Enemies objects  
 * Goomba
