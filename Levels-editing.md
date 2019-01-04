@@ -10,7 +10,11 @@ Each level file has two layers:
 ## Enemies objects  
 * Goomba
 * Koopa
-* Buzzy Beetle
+* BuzzyBeetle
+* HammerBro
+* LakitySpawner
+* CheepCheep
+
 ## Pickups objects  
 ## Items objecs  
 ## Level portals  
